@@ -1,0 +1,11 @@
+{
+  "name": "poorman",
+  "version": "0.1.0",
+  "description": "Minimal everything: terse output + minimal code + disciplined. An always-on lean mode for coding agents.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check": "node scripts/build.js --check",
+    "test": "node --test"
+  }
+}
